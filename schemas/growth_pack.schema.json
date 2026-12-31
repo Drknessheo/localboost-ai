@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GrowthPack",
+  "type": "object",
+  "required": [
+    "id",
+    "business_type",
+    "verified_at",
+    "source_url",
+    "templates"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "business_type": {
+      "type": "string"
+    },
+    "verified_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_url": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "ACTIVE",
+        "ARCHIVED",
+        "DONE"
+      ]
+    },
+    "templates": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+window.FR={log:(e,st)=>console.log(new Date().toISOString(),e,st)};

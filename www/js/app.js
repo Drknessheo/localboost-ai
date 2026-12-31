@@ -1,0 +1,1 @@
+document.getElementById('go').onclick=()=>{const r=Engine.gen(biz.value,city.value,state.value,zip.value);out.value=[...r.keywords,...r.hashtags,'',r.post].join('\n');FR.log('generate','GENERATING')};document.getElementById('copy').onclick=async()=>{await navigator.clipboard.writeText(out.value);FR.log('copy','COPIED')};

@@ -1,0 +1,1 @@
+window.Engine={gen:(b,c,s,z)=>({keywords:[`${b} in ${c} ${s}`,`best ${b} near ${z}`,`${b} ${c} ${s} reviews`],hashtags:[`#${c.replace(/\s/g,'')}`,`#${b.replace(/\s/g,'')}`,'#SupportLocal'],post:`Looking for ${b} in ${c}, ${s} ${z}? Message us today!`})};

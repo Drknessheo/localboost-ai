@@ -1,0 +1,12 @@
+[
+  {
+    "id": "gp_detailing_001",
+    "business_type": "Auto Detailing",
+    "verified_at": "2026-12-31T00:00:00Z",
+    "source_url": "TODO / VERIFY",
+    "status": "ACTIVE",
+    "templates": [
+      "{business} in {city}, {state} {zip}"
+    ]
+  }
+]
